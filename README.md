@@ -2,7 +2,7 @@
 
 Render **The Evening Shift**, a 116-second scripted game walkthrough featuring Nico and Ash. The doctor can be seen opening a guidebook, comparing conditions, searching by symptom and selecting treatments while a shared clock counts down. The second consultation switches from piano to a faster score as the waiting room fills.
 
-This is an editable reconstruction of the video production source. Choices and cursor movements play according to the timeline. This package builds a fresh version of the film with the project's artwork and recordings. Typography, some controls and sound details differ from the original export.
+Project's artwork and recordings, Typography, some controls and sound details differ from the original export.
 
 ## Render the video
 
@@ -37,17 +37,5 @@ docker run --rm -v "$PWD/build:/app/build" odd-hours-clinic
 | Change a character or room | assets/art/ | Replace one sprite or backdrop and render again. |
 
 The art, patient voices and sound effects are included in the download. See [media credits and permissions](ASSETS.md) before publishing the media in a public repository. The Python code and documentation use the [MIT License](LICENSE).
-
-## Put this on GitHub
-
-Unzip this package. In an empty GitHub repository use **Add file → Upload files** and upload the contents of this folder, including the assets directory. Alternatively, run these commands in the extracted folder, substituting your own empty repository's URL:
-
-```sh
-git init -b main
-git add .
-git commit -m "Add Odd Hours Clinic walkthrough renderer"
-git remote add origin https://github.com/YOUR-ACCOUNT/odd-hours-clinic.git
-git push -u origin main
-```
 
 Game project credits from the class presentation: Alivia Peng, Renata Rosales-Verdugo, Ilyas Qadir, Cruz Morrison and Rakan Bandar.
